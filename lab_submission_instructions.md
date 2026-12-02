@@ -36,9 +36,9 @@
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| **Student ID:**                                                                                    | 166992            |
+| **Name:**                                                                                          | Bakhita Rose             |
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |I built the 10%–90% prediction range for JPM's next-day return with quantile regression (gradient boosting) on the group's shared walk-forward folds, and measured its coverage: 77.0% of actual returns fell inside the range against an 80% target, so the model is slightly overconfident. I also produced the 63-day price forecast with a widening range, and saved forecast_basic.csv. My branch https://github.com/BI-course/TmeSeriesForecastingandNeuralNetworks-c5/tree/feature/uncertainty-forecast.             |
 
 **Member 5**
 
