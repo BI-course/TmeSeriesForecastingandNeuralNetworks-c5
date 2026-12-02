@@ -18,9 +18,11 @@ All four files are read from one folder, set by the `DataFolder` parameter:
 
 Dates must be `YYYY-MM-DD`. Extra columns are fine; a missing or renamed column breaks the refresh.
 
-Right now `DataFolder` points to `powerbi/placeholder_data/`. Those files come from `make_placeholder_data.py`: real JPM closes and real model predictions, but the forecast paths are a simple average-return projection and the ARMAX/Ridge/GBM metrics rows are marked PLACEHOLDER (no DM test). **Don't present them as results.**
+`DataFolder` now points to `data\` (switched 2 Dec 2026) and the dashboard shows the real results: Bakhita's `forecast_basic.csv`, `forecast_intermediate.csv` and `actual_last_year.csv` (PR #10) and Justin's `metrics.csv` (PR #11). Those files reach `main` when PRs #10 and #11 merge.
 
-## Swapping in the real files (once Bakhita's CSVs are in `data/`)
+`powerbi/placeholder_data/` is kept only for testing. Its files come from `make_placeholder_data.py` and its metrics rows are marked PLACEHOLDER. **Don't present them as results.**
+
+## Pointing the dashboard at a data folder
 
 1. Open `forecast_dashboard.pbix`.
 2. Home > Transform data > **Edit parameters**. Set `DataFolder` to
@@ -30,7 +32,5 @@ Right now `DataFolder` points to `powerbi/placeholder_data/`. Those files come f
 5. Save.
 
 If the refresh fails, the error names the missing column. Compare the file with the table above.
-
-Note: the `data/forecast_basic.csv` there today is the old Notebook 7 export (`horizon_days, forecast_close, lower_10, upper_90, ...`), not the work-plan format. Bakhita's version must use `date, forecast, lower, upper`.
 
 Re-make the placeholders (standard library only): `python powerbi/make_placeholder_data.py`
