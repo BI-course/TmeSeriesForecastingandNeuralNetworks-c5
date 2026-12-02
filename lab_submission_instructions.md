@@ -44,9 +44,9 @@
 
 | **Details**                                                                                        | **Comment** |
 |:---------------------------------------------------------------------------------------------------|:------------|
-| **Student ID:**                                                                                    |             |
-| **Name:**                                                                                          |             |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** |             |
+| **Student ID:**                                                                                    | 166102      |
+| **Name:**                                                                                          | Mark Ndung'u Kinuthia |
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** | **Part:** I built the Power BI dashboard (`powerbi/forecast_dashboard.pbix`). The Baseline page shows JPM's closes for the last 12 months, the 63-day forecast and the 10% to 90% range. The Intermediate page compares the 63-day price paths from naive, ARMAX, Ridge and gradient boosting, with a table of the forecast values and the error metrics table (naive row first). All the CSVs load from one `DataFolder` parameter, so moving from placeholder data to the team's real files is one setting and a refresh. I also recorded the dashboard part of the video. <br>**Branch:** [feature/powerbi-video](https://github.com/BI-course/TmeSeriesForecastingandNeuralNetworks-c5/tree/feature/powerbi-video) <br>**Learned:** Power BI finds data by column name, so the CSV columns have to be agreed with the rest of the team before the files exist, or the refresh breaks. I also learned to label placeholder rows clearly so test numbers are never shown as results, and that a dashboard for a manager should lead with the naive forecast, because none of our models beat it. |
 
 ## Scenario
 

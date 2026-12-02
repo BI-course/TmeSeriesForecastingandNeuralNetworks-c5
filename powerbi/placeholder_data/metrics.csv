@@ -1,0 +1,6 @@
+Model,RMSE (return),MAE (return),R2 out-of-sample,Directional accuracy,RMSE (price),MAE (price),DM statistic,DM p-value,Verdict vs naive,Test days,Test from,Test to
+Naive (no change),0.018898,0.012514,0.0,,2.981647,2.017082,,,Benchmark,1790,2019-10-08,2026-11-19
+Drift (training mean),0.018892,0.012484,0.000628,0.534078,2.980653,2.010412,-0.370106,0.711347,No significant difference,1790,2019-10-08,2026-11-19
+ARMAX,0.019127,0.012649,-0.02437,0.506145,3.011705,2.036686,,,PLACEHOLDER (waiting for Justin's table),1790,2019-10-08,2026-11-19
+Ridge regression,0.01962,0.012984,-0.07788,0.500559,3.068096,2.087082,,,PLACEHOLDER (waiting for Justin's table),1790,2019-10-08,2026-11-19
+Gradient boosting,0.019713,0.012624,-0.088153,0.525698,3.019954,2.025245,,,PLACEHOLDER (waiting for Justin's table),1790,2019-10-08,2026-11-19
