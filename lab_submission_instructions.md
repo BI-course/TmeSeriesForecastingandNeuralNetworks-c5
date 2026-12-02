@@ -22,7 +22,7 @@
 |:---------------------------------------------------------------------------------------------------|:------------|
 | **Student ID:**                                                                                    | 158787            |
 | **Name:**                                                                                          | Macharia Justin Ngunjiri            |
-| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** | Part: Built the shared evaluation harness (group_utils.py) with the walk-forward splits, naive forecast, metrics and Diebold-Mariano test, ran the naive forecast through the folds, built the master results table with the naive row first, and wrote the verdict for the client.<br>**Branch:** https://github.com/BI-course/TmeSeriesForecastingandNeuralNetworks-c5/tree/feature/evaluation.<br>**Learned:** why every model must be scored on the same test dates against the same naive forecast, and how the Diebold-Mariano p-value tells real forecasting skill apart from luck.           |
+| **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** | Part: Built the shared evaluation harness (group_utils.py: walk-forward splits, naive forecast, metrics and Diebold-Mariano test), built the master results table with naive as the first row, and wrote the client verdict.<br>**Branch:** https://github.com/BI-course/TmeSeriesForecastingandNeuralNetworks-c5/tree/feature/evaluation<br>**Learned:** that every model must be scored on the same test dates against the same naive forecast, and that a lower RMSE is not a win unless the Diebold-Mariano test says it is not luck. On JPM, none of our models beat naive.       |
 
 **Member 3**
 
