@@ -4,7 +4,7 @@
 
 ## Student Details
 
-**Name of the team on GitHub Classroom:**
+**Name of the team on GitHub Classroom:** 202604-C5
 
 **Team Member Contributions:**
 
@@ -47,6 +47,20 @@
 | **Student ID:**                                                                                    | 166102      |
 | **Name:**                                                                                          | Mark Ndung'u Kinuthia |
 | **What part of the lab did you personally contribute to,** <br>**and what did you learn from it?** | **Part:** I built the Power BI dashboard (`powerbi/forecast_dashboard.pbix`). The Baseline page shows JPM's closes for the last 12 months, the 63-day forecast and the 10% to 90% range. The Intermediate page compares the 63-day price paths from naive, ARMAX, Ridge and gradient boosting, with a table of the forecast values and the error metrics table (naive row first). All the CSVs load from one `DataFolder` parameter, so moving from placeholder data to the team's real files is one setting and a refresh. I also recorded the dashboard part of the video. <br>**Branch:** [feature/powerbi-video](https://github.com/BI-course/TmeSeriesForecastingandNeuralNetworks-c5/tree/feature/powerbi-video) <br>**Learned:** Power BI finds data by column name, so the CSV columns have to be agreed with the rest of the team before the files exist, or the refresh breaks. I also learned to label placeholder rows clearly so test numbers are never shown as results, and that a dashboard for a manager should lead with the naive forecast, because none of our models beat it. |
+
+## Written Verdict
+
+*From section 6 of [02_naive_evaluation.ipynb](02_naive_evaluation.ipynb), written by Macharia Justin Ngunjiri.*
+
+**Our best model does not beat the naive "tomorrow = today" forecast on days it never saw.**
+
+*How we know.* We tested ARMAX, Ridge regression and gradient boosting on JPMorgan Chase over **1,790 trading days (8 October 2019 to 19 November 2026)** using walk-forward validation: each quarter the models were retrained on all earlier data and then asked to forecast a quarter they had never seen. The best model, ARMAX, had a price RMSE of **$3.01** against **$2.98** for the naive forecast (Ridge $3.07, gradient boosting $3.02). The Diebold-Mariano p-value for ARMAX was **0.024** and for Ridge **0.007**, so both are significantly *worse* than naive. Gradient boosting is also worse, but its p-value of **0.113** is above 0.05, so that difference could easily be chance. No model is better than naive.
+
+*How much to trust the 63-day forecast.* The central line is flat at **$310.53** because no model beats naive. The 80% range for day 63 (17 February 2027) runs from **$282.58 to $372.27**. In testing, the actual next-day returns fell inside the 10-90% range **77.0%** of the time (target 80%). That is slightly below target, so the range is somewhat overconfident and the true spread is likely a little wider. Treat the central line as a rough guess; the range is the real message.
+
+*Limitation.* The test period is one stretch of market history that includes the 2020 crash and the 2023 bank stress, so results may differ in a calmer or different regime. Forecast dates also ignore exchange holidays.
+
+---
 
 ## Scenario
 
