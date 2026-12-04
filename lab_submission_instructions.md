@@ -200,7 +200,7 @@ For all three tiers, submit the link to a short video (not more than 4 minutes) 
 
 | **Key**                | **Value** |
 |:-----------------------|:----------|
-| **Link to the video:** |           |
+| **Link to the video:** | https://drive.google.com/drive/folders/1XBqGdO7gWDV28Enu-HF4DEHEI-u5ccZz?usp=drive_link          |
 
 ---
 
